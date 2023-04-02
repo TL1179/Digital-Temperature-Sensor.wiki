@@ -34,4 +34,4 @@ First thing was that I needed to breakdown these two libraries to try and replic
 I also found this code that I tried to compare to create the libraries https://github.com/nimaltd/ds18b20.
 
 
-Sadly my .h and .c files to create a OneWire communication and Sensor Control library failed.
+Sadly my .h and .c files to create a OneWire communication and Sensor Control library failed.  I would say that it was due to the complexity of the systems what I was trying to base mine off of.  Rather than putting the time into just making one sensor work, I invested into the OneWire communication and multi sensor communication that was way to advanced for me.
