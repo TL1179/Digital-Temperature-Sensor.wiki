@@ -27,11 +27,10 @@ The loop section needed the "requestTemperatures", "getAddress", and "getTempC" 
 In total my library needed to be able to do these 5 commands that were displayed in this Arduino code.
 
 
-I attempted to breakdown these two libraries to try and replicate it.
-
 ![image](https://user-images.githubusercontent.com/95442814/229374981-46fb83f5-81c8-47ca-8071-1c72ead2e957.png)
 
-I also found this code that I tried to compare to create the libraries https://github.com/nimaltd/ds18b20.
+I attempted to breakdown these two libraries to try and replicate it.  
+I also found this code that I tried compare to for the libraries https://github.com/nimaltd/ds18b20.
 
 Sadly my .h and .c files to create a OneWire communication and Sensor Control library failed.  I would say that it was due to the complexity of the systems what I was trying to base mine off of.  Rather than putting the time into just making one sensor work, I invested into the OneWire communication and multi sensor communication that was way to advanced for me.  With https://github.com/nimaltd/ds18b20 github library for instance I didn't realize that there were so many dependencies of different .h files.  This really increased the amount of work because not only was I trying to replicate and understand the base OneWire and Sensor Control files I was also trying to simplify all of the other dependencies for my code.
 
