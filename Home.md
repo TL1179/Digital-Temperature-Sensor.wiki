@@ -20,20 +20,20 @@ I set my breadboard up like this with the two sensors in parallel with each othe
 <br />
 
 
-![image](https://user-images.githubusercontent.com/95442814/229375896-31785a0c-dd0f-45e2-80b7-ffe8b00239bf.png)
+<kbd> <img src="https://user-images.githubusercontent.com/95442814/229375896-31785a0c-dd0f-45e2-80b7-ffe8b00239bf.png" /> </kbd>
 
   The setup section needed the "**getDeviceCount**" and "**getAddress**" commands.<br />
 <br />
 
 
-![image](https://user-images.githubusercontent.com/95442814/229376118-070290d9-27db-4ab9-ae7a-30fab47467d7.png)
+<kbd> <img src="https://user-images.githubusercontent.com/95442814/229376118-070290d9-27db-4ab9-ae7a-30fab47467d7.png" /> </kbd>
 
   The loop section needed the "**requestTemperatures**", "**getAddress**", and "**getTempC**" commands.
 In total my library needed to be able to do these 5 commands that were displayed in this Arduino code.<br />
 <br />
 
 
-![image](https://user-images.githubusercontent.com/95442814/229374981-46fb83f5-81c8-47ca-8071-1c72ead2e957.png)
+<kbd> <img src="https://user-images.githubusercontent.com/95442814/229374981-46fb83f5-81c8-47ca-8071-1c72ead2e957.png" /> </kbd>
 
 I attempted to breakdown these two libraries to try and replicate it.  I also found this code that I tried compare to for the libraries https://github.com/nimaltd/ds18b20.<br />
 <br />
