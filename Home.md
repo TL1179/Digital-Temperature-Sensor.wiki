@@ -14,7 +14,7 @@ I set my breadboard up like this with the two sensors in parallel with each othe
 ---------------------------------------------------------------------
 ## **<p align="center">Arduino Code</p>**
 
-![image](https://user-images.githubusercontent.com/95442814/229375109-04f74d54-d500-40b4-9efc-6fd53d1627ff.png)
+<kbd> <img src="https://user-images.githubusercontent.com/95442814/229375109-04f74d54-d500-40b4-9efc-6fd53d1627ff.png" /> </kbd>
 
   This printAddress section used the "**deviceAddress**" command.  <br />
 <br />
