@@ -1,6 +1,6 @@
 ## **<p align="center">Arduino Intro</p>**
 
-To test out if my sensors worked I mirrored this project https://www.youtube.com/watch?v=lSVOtoMqtrI.  My goal was to get it to work, see what would happen if other parts of the code were changed, and try to understand having the multiple sensors on one data line.
+To test out if my sensors worked I mirrored this project https://www.youtube.com/watch?v=lSVOtoMqtrI.  My goal was to get the temperature sensors to communicate with the Arduino to read the temperatures, see what would happen if other parts of the code were changed, and try to understand having the multiple sensors on one data line.
   There are also two linked githubs that had the libraries for the OneWire communication and code for multiple devices at https://github.com/PaulStoffregen/OneWire and https://github.com/milesburton/Arduino-Temperature-Control-Library.
 
 <p align="center">
